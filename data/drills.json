@@ -1,0 +1,1020 @@
+{
+  "drills": [
+    {
+      "id": "pound_right", "level": "BEGINNER", "gate": true,
+      "name": "Right-hand pound", "summary": "The base of Kyrie's handle: hard, low, fast.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["Get in your stance: feet wider than your shoulders, knees bent, chest up.", "Pound the ball hard with your right hand, outside your right foot.", "Keep it under your knee and keep your eyes on the phone."],
+      "cues": ["The harder you pound, the faster it comes back to your hand.", "Off-hand up like you're holding off a defender."],
+      "source": "HoopsKing 'How to Dribble Like Kyrie Irving' pound series"
+    },
+    {
+      "id": "pound_left", "level": "BEGINNER", "gate": true,
+      "name": "Left-hand pound", "summary": "Same pound, weak hand. Make it as strong as your right.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["Stance low, ball outside your left foot.", "Pound it hard with your left hand for the whole set.", "Eyes on the phone, not the ball."],
+      "cues": ["Your left has to scare a defender as much as your right.", "Stay low the whole 30 seconds."],
+      "source": "HoopsKing pound series"
+    },
+    {
+      "id": "low_pound_right", "level": "BEGINNER",
+      "name": "Kyrie low pound (right)", "summary": "Shin-high pounds. Short, fast, violent.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.5, "maxHeight": 0.6,
+      "steps": ["Sit low, lower than a normal stance.", "Pound with your right hand so the ball never rises past your shin.", "Fast fingertips, wrist snaps the ball down."],
+      "cues": ["Lower ball, less time for a steal.", "Kyrie's dribble lives below the knee."],
+      "source": "Andscape on Kyrie's very low dribble"
+    },
+    {
+      "id": "low_pound_left", "level": "BEGINNER",
+      "name": "Kyrie low pound (left)", "summary": "Shin-high pounds with your left hand.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.5, "maxHeight": 0.6,
+      "steps": ["Sit low.", "Pound with your left hand, ball no higher than your shin.", "Keep the rhythm fast and even."],
+      "cues": ["Short dribble, quick hands.", "Eyes up."],
+      "source": "Andscape on Kyrie's very low dribble"
+    },
+    {
+      "id": "v_right", "level": "BEGINNER",
+      "name": "Right V-dribble", "summary": "Push the ball side to side in front of you with one hand.",
+      "pattern": ["V"], "target": {"type": "REPS", "value": 20},
+      "steps": ["Stance low, ball in your right hand.", "Push it in toward the middle so it bounces in front of you, then pull it back out to your right side.", "The ball draws a V: middle, outside, middle."],
+      "cues": ["Hand on the side of the ball, not the top.", "Keep the bounce below the knee."],
+      "source": "HoopsKing pound series (front V dribbles)"
+    },
+    {
+      "id": "v_left", "level": "BEGINNER",
+      "name": "Left V-dribble", "summary": "Same V, weak hand.",
+      "pattern": ["V"], "target": {"type": "REPS", "value": 20},
+      "steps": ["Ball in your left hand.", "Push it to the middle, pull it back outside your left foot.", "Smooth and low."],
+      "cues": ["Control first, then speed."],
+      "source": "HoopsKing pound series"
+    },
+    {
+      "id": "crossover", "level": "BEGINNER", "gate": true,
+      "name": "Low crossover", "summary": "Hand to hand in front of you, low and wide.",
+      "pattern": ["CROSS"], "target": {"type": "REPS", "value": 20},
+      "steps": ["Stance low, ball in one hand outside your foot.", "Push it across your body so it bounces in the middle, in front of your feet.", "Catch it outside your other hip. Go back the other way."],
+      "cues": ["Wide: from outside one foot to outside the other.", "Low: under the knee the whole way.", "Hard: the cross should be a pound, not a pass."],
+      "source": "Basketball Canada: 3 ways to change direction; Hoop Tactics front crossover"
+    },
+    {
+      "id": "pound_pound_cross", "level": "BEGINNER",
+      "name": "Pound, pound, cross", "summary": "Two hard pounds then a crossover. The basic rhythm.",
+      "pattern": ["POUND", "POUND", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Two hard pounds with one hand.", "Cross it over to the other hand.", "Two pounds with that hand, cross back."],
+      "cues": ["Same height on all three dribbles.", "No pause before the cross."],
+      "source": "Basketball Canada change-of-direction progression (two dribbles then cross)"
+    },
+    {
+      "id": "between", "level": "BEGINNER", "gate": true,
+      "name": "Between the legs", "summary": "Switch hands by bouncing the ball under you.",
+      "pattern": ["BETWEEN"], "target": {"type": "REPS", "value": 20},
+      "steps": ["Stagger your feet: one foot forward, wide stance.", "Bounce the ball between your legs, under your body, to the other hand.", "Switch which foot is forward as you get comfortable."],
+      "cues": ["Ball goes under you, not in front of you.", "Stay low so the ball has room."],
+      "source": "Basketball Canada: 3 ways to change direction"
+    },
+    {
+      "id": "behind", "level": "BEGINNER", "gate": true,
+      "name": "Behind the back", "summary": "Wrap the ball around your back to the other hand.",
+      "pattern": ["BEHIND"], "target": {"type": "REPS", "value": 16},
+      "steps": ["Ball in one hand at your side.", "Swing it behind your hips and bounce it so it comes up to your other hand.", "Go back the other way."],
+      "cues": ["Push it with your whole hand, wrap around your hip.", "Keep the ball low behind you."],
+      "source": "Basketball Canada; Boston.com on Kyrie's behind-the-back"
+    },
+    {
+      "id": "inout_right", "level": "BEGINNER",
+      "name": "Right in-and-out", "summary": "Fake the crossover, keep the ball.",
+      "pattern": ["INOUT"], "target": {"type": "REPS", "value": 16},
+      "steps": ["Ball in your right hand.", "Push it toward the middle like you're crossing, and dip your right shoulder in.", "Roll your hand over the ball and pull it back outside."],
+      "cues": ["Sell it with the shoulder, not just the ball.", "Same hand the whole time."],
+      "source": "HoopsKing (in-and-out); Hoop Tactics in-and-out fake crossover"
+    },
+    {
+      "id": "inout_left", "level": "BEGINNER",
+      "name": "Left in-and-out", "summary": "Same fake, weak hand.",
+      "pattern": ["INOUT"], "target": {"type": "REPS", "value": 16},
+      "steps": ["Ball in your left hand.", "Push toward the middle and dip your left shoulder.", "Pull it back out with the same hand."],
+      "cues": ["Shoulder goes in, ball comes back out."],
+      "source": "HoopsKing; Hoop Tactics"
+    },
+    {
+      "id": "shuffle_cross", "level": "BEGINNER",
+      "name": "Shuffle crossover", "summary": "Change direction while your feet move.",
+      "pattern": ["CROSS"], "target": {"type": "REPS", "value": 16},
+      "steps": ["Shuffle one big step sideways, dribbling.", "Plant, cross the ball over, shuffle back the other way.", "Stay inside the camera frame."],
+      "cues": ["Plant hard on the outside foot as you cross.", "Ball and feet change direction together."],
+      "source": "HoopsKing 15 dribbling drills (lateral shuffle and crossover)"
+    },
+    {
+      "id": "hesi_pound", "level": "BEGINNER",
+      "name": "Hesitation pound", "summary": "Change of pace: fast, slow, fast.",
+      "pattern": ["POUND", "POUND", "HESI"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Two fast pounds.", "Hesitate: rise up a little and slow the ball down for one beat, like you're about to stop.", "Then go fast again."],
+      "cues": ["The rise sells it: your head and hips come up.", "Speed difference is the move."],
+      "source": "Fansided on Kyrie's hang dribble / hesitation"
+    },
+
+    {
+      "id": "hesi_cross", "level": "PRO", "gate": true,
+      "name": "Hesi crossover", "summary": "Freeze them with the hesi, then cross hard.",
+      "pattern": ["HESI", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Hesitate: rise up, slow the ball for a beat.", "Explode into a low, wide crossover.", "Reset with a pound or two and go again."],
+      "cues": ["Slow, then very fast.", "Get lower on the cross than you were on the hesi."],
+      "source": "Andscape: hesitation into a powerful crossover"
+    },
+    {
+      "id": "hang_cross", "level": "PRO", "gate": true,
+      "name": "Hang dribble into crossover", "summary": "Kyrie's drive starter: hang it, then go.",
+      "pattern": ["HANG", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Let the ball hang on your hip for a split second at the top of the dribble.", "Stay low and fake with your eyes and shoulders while it hangs.", "Snap it down into a hard crossover."],
+      "cues": ["The hang freezes the defender; the cross beats them.", "Ball up at your hip, body still low."],
+      "source": "Fansided 'Modern Moves: Kyrie Irving's hang dribble'"
+    },
+    {
+      "id": "hang_between", "level": "PRO",
+      "name": "Hang dribble into between", "summary": "Hang it, then go between the legs.",
+      "pattern": ["HANG", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Hang the ball on your hip for a split second.", "Step into a staggered stance and go between your legs."],
+      "cues": ["Hang high, between low."],
+      "source": "Fansided on Kyrie's hang dribble"
+    },
+    {
+      "id": "double_cross", "level": "PRO",
+      "name": "Double crossover", "summary": "Cross and cross back before they recover.",
+      "pattern": ["CROSS", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Low crossover one way.", "Immediately cross it back.", "Two crosses = one rep."],
+      "cues": ["Both crosses wide and low.", "Second cross is the attack."],
+      "source": "Fansided 'Kyrie Irving dribble moves that are pure sorcery'"
+    },
+    {
+      "id": "inout_cross", "level": "PRO", "gate": true,
+      "name": "In-and-out crossover", "summary": "Fake one way, cross the other.",
+      "pattern": ["INOUT", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["In-and-out: push the ball in, dip the shoulder, pull it back out.", "Then cross it over for real."],
+      "cues": ["The fake has to look exactly like the cross.", "No extra dribble between them."],
+      "source": "Hoop Tactics in-and-out fake crossover"
+    },
+    {
+      "id": "between_behind", "level": "PRO", "gate": true,
+      "name": "Between–behind", "summary": "Between the legs straight into behind the back.",
+      "pattern": ["BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Go between your legs.", "As it lands in the other hand, wrap it behind your back.", "You finish in the hand you started with."],
+      "cues": ["One smooth chain, no pound in between.", "Keep both moves under the knee."],
+      "source": "Boston.com: Kyrie's between and behind-the-back combinations"
+    },
+    {
+      "id": "cross_between", "level": "PRO",
+      "name": "Cross–between", "summary": "Crossover into between the legs.",
+      "pattern": ["CROSS", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Low crossover.", "Step your foot forward and go straight between your legs."],
+      "cues": ["Feet move during the cross so the between is ready."],
+      "source": "Basketball Canada change-of-direction combos"
+    },
+    {
+      "id": "cross_behind", "level": "PRO",
+      "name": "Cross–behind", "summary": "Crossover into behind the back.",
+      "pattern": ["CROSS", "BEHIND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Crossover.", "Wrap it behind your back right away."],
+      "cues": ["Behind the back when they reach for the cross."],
+      "source": "Boston.com on Kyrie's behind-the-back"
+    },
+    {
+      "id": "between_cross", "level": "PRO",
+      "name": "Between–cross", "summary": "Between the legs into a crossover.",
+      "pattern": ["BETWEEN", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Between the legs.", "Cross it back in front."],
+      "cues": ["Shift your weight with the ball."],
+      "source": "Basketball Canada change-of-direction combos"
+    },
+    {
+      "id": "behind_cross", "level": "PRO",
+      "name": "Behind–cross", "summary": "Behind the back into a crossover.",
+      "pattern": ["BEHIND", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Behind the back.", "Cross it back in front."],
+      "cues": ["Ball close to your hip on the wrap."],
+      "source": "Basketball Canada change-of-direction combos"
+    },
+    {
+      "id": "spin", "level": "PRO",
+      "name": "Spin dribble", "summary": "Turn your back, keep the ball tight, come out facing them.",
+      "pattern": ["SPIN"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Plant your foot and turn your back to the phone.", "Pull the ball around tight to your hip with the same hand.", "Finish the turn facing the phone again."],
+      "cues": ["Ball on your hip, not swinging wide.", "Quick turn: under a second and a half."],
+      "source": "Issaquah dribbling: spin as a change of direction"
+    },
+    {
+      "id": "cross_spin", "level": "PRO", "gate": true,
+      "name": "Cross into spin", "summary": "Kyrie's spin cycle: cross to get them leaning, spin away.",
+      "pattern": ["CROSS", "SPIN"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Hard crossover.", "As your weight lands, spin away the other way.", "Come out of the spin facing the phone."],
+      "cues": ["The cross sets it up; the spin finishes it.", "Tight to the body."],
+      "source": "Sportskeeda 'Kyrie Irving's spin cycle'"
+    },
+    {
+      "id": "snatch_cross", "level": "PRO",
+      "name": "Snatch-back crossover", "summary": "Hop back to make space, then cross.",
+      "pattern": ["RETREAT", "CROSS"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Take a step toward the phone dribbling.", "Hop back hard, pulling the ball with you.", "Cross it over as you land."],
+      "cues": ["The hop back has to be big and fast.", "Land low, ready to go."],
+      "source": "Andscape: hard dribbles into step-back space"
+    },
+    {
+      "id": "handy_combo", "level": "PRO",
+      "name": "Low-low-cross (Handy combo)", "summary": "Two quick low dribbles then a cross, at game speed.",
+      "pattern": ["POUND", "POUND", "CROSS"], "target": {"type": "REPS", "value": 15}, "minTempo": 2.5, "maxRepMs": 1100,
+      "steps": ["Two very fast, very low pounds.", "Cross immediately.", "The whole rep in about a second."],
+      "cues": ["This is Kyrie's trainer's combo: speed and height, nothing fancy."],
+      "source": "Andscape: coach Handy's two- and three-low dribble combinations"
+    },
+    {
+      "id": "inout_between", "level": "PRO",
+      "name": "In-and-out to between", "summary": "Fake in, go between.",
+      "pattern": ["INOUT", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["In-and-out with the shoulder dip.", "Go straight between your legs."],
+      "cues": ["Sell the fake, then switch."],
+      "source": "Hoop Tactics; Basketball Canada"
+    },
+    {
+      "id": "hesi_between", "level": "PRO",
+      "name": "Hesi to between", "summary": "Kyrie mixing the hesi with a between.",
+      "pattern": ["HESI", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Hesitate: rise and slow the ball.", "Burst into a between-the-legs."],
+      "cues": ["Rise on the hesi, drop on the between."],
+      "source": "Boston.com: Kyrie's hesitation mixed with between-the-legs"
+    },
+    {
+      "id": "double_between", "level": "PRO",
+      "name": "Double between", "summary": "Between, then between back.",
+      "pattern": ["BETWEEN", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Between the legs.", "Switch your feet and go between again."],
+      "cues": ["Quick feet: the forward foot changes each time."],
+      "source": "Basketball Canada change-of-direction progression"
+    },
+    {
+      "id": "double_behind", "level": "PRO",
+      "name": "Double behind", "summary": "Behind the back and back again.",
+      "pattern": ["BEHIND", "BEHIND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Behind the back.", "Straight back behind the back the other way."],
+      "cues": ["Keep it low and tight to the hips."],
+      "source": "Basketball Canada change-of-direction progression"
+    },
+    {
+      "id": "hesi_inout", "level": "PRO",
+      "name": "Hesi to in-and-out", "summary": "Two fakes in a row.",
+      "pattern": ["HESI", "INOUT"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Hesitate.", "Then an in-and-out with a big shoulder dip."],
+      "cues": ["Fake on fake: make them guess twice."],
+      "source": "DSYSA dribbling (hesitation 'rocker' and in-and-out)"
+    },
+    {
+      "id": "pound_behind", "level": "PRO",
+      "name": "Pound into behind", "summary": "Split the trap: one pound, then behind the back.",
+      "pattern": ["POUND", "BEHIND"], "target": {"type": "REPS", "value": 12}, "maxRepMs": 900,
+      "steps": ["One hard pound.", "Wrap it behind your back right away."],
+      "cues": ["Fast: this is how Kyrie split defenders."],
+      "source": "Boston.com: behind-the-back to split defenders"
+    },
+
+    {
+      "id": "kyrie_chain", "level": "MASTER", "gate": true,
+      "name": "Kyrie chain: hesi–cross–between–behind", "summary": "Four moves, no stop.",
+      "pattern": ["HESI", "CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hesitate.", "Crossover.", "Between the legs.", "Behind the back. That's one rep."],
+      "cues": ["No extra dribbles anywhere in the chain.", "Stay low from the cross on."],
+      "source": "Boston.com and Andscape on Kyrie's move combinations"
+    },
+    {
+      "id": "cross_between_behind", "level": "MASTER", "gate": true,
+      "name": "Cross–between–behind", "summary": "Three switches in a row.",
+      "pattern": ["CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Crossover.", "Between.", "Behind."],
+      "cues": ["Every switch low and quick."],
+      "source": "Basketball Canada: crossover, between, behind"
+    },
+    {
+      "id": "hang_cross_behind", "level": "MASTER",
+      "name": "Hang–cross–behind", "summary": "Hang it, cross, then wrap.",
+      "pattern": ["HANG", "CROSS", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hang the ball at your hip.", "Cross hard.", "Behind the back."],
+      "cues": ["Hang slow, everything after fast."],
+      "source": "Fansided on Kyrie's hang dribble"
+    },
+    {
+      "id": "inout_cross_spin", "level": "MASTER",
+      "name": "In-and-out–cross–spin", "summary": "Fake, cross, spin away.",
+      "pattern": ["INOUT", "CROSS", "SPIN"], "target": {"type": "REPS", "value": 8},
+      "steps": ["In-and-out.", "Crossover.", "Spin back the other way."],
+      "cues": ["Three directions in two seconds."],
+      "source": "Sportskeeda spin cycle; Hoop Tactics in-and-out"
+    },
+    {
+      "id": "between_behind_cross", "level": "MASTER",
+      "name": "Between–behind–cross", "summary": "Two hidden switches then an attack cross.",
+      "pattern": ["BETWEEN", "BEHIND", "CROSS"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Between.", "Behind.", "Crossover."],
+      "cues": ["The cross at the end is the attack: widest and hardest."],
+      "source": "Basketball Canada change-of-direction combos"
+    },
+    {
+      "id": "double_cross_spin", "level": "MASTER",
+      "name": "Double cross into spin", "summary": "Cross, cross, spin.",
+      "pattern": ["CROSS", "CROSS", "SPIN"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Cross.", "Cross back.", "Spin."],
+      "cues": ["Spin tight off the second cross."],
+      "source": "Sportskeeda spin cycle; Fansided double crossover"
+    },
+    {
+      "id": "snatch_between_cross", "level": "MASTER",
+      "name": "Snatch-back–between–cross", "summary": "Make space, then two switches.",
+      "pattern": ["RETREAT", "BETWEEN", "CROSS"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hop back with the ball.", "Between the legs.", "Crossover."],
+      "cues": ["Big hop back, then low and fast."],
+      "source": "Andscape: hard dribbles creating space"
+    },
+    {
+      "id": "hesi_inout_behind", "level": "MASTER",
+      "name": "Hesi–in-and-out–behind", "summary": "Two fakes, then the real switch.",
+      "pattern": ["HESI", "INOUT", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hesitate.", "In-and-out.", "Behind the back."],
+      "cues": ["Sell both fakes."],
+      "source": "DSYSA; Hoop Tactics; Boston.com"
+    },
+    {
+      "id": "speed_cross", "level": "MASTER", "gate": true,
+      "name": "Speed crossovers", "summary": "As many clean crosses as you can in 30 seconds.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["Low, wide crossovers as fast as you can.", "Don't let speed bring the ball up."],
+      "cues": ["Two crosses a second, under the knee."],
+      "source": "Breakthrough Basketball ball-handling progressions"
+    },
+    {
+      "id": "speed_between", "level": "MASTER",
+      "name": "Speed between the legs", "summary": "Fast betweens for 30 seconds.",
+      "pattern": ["BETWEEN"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 1.6,
+      "steps": ["Between the legs, switching feet each time.", "Fast feet, low ball."],
+      "cues": ["Feet and ball on the same beat."],
+      "source": "Breakthrough Basketball ball-handling progressions"
+    },
+    {
+      "id": "two_ball_together", "level": "MASTER", "gate": true,
+      "name": "Two-ball together", "summary": "Both balls hit the floor at the same time.",
+      "pattern": ["TWO_TOGETHER"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["A ball in each hand.", "Pound both at the same time, below the knee."],
+      "cues": ["One sound, not two.", "Eyes up."],
+      "source": "Breakthrough Basketball two-ball drills; HoopsKing stationary two-ball"
+    },
+    {
+      "id": "two_ball_alt", "level": "MASTER", "gate": true,
+      "name": "Two-ball alternate", "summary": "Left, right, left, right.",
+      "pattern": ["TWO_ALT"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["A ball in each hand.", "Alternate: one up while the other is down."],
+      "cues": ["Even rhythm, like walking."],
+      "source": "Breakthrough Basketball two-ball drills"
+    },
+    {
+      "id": "two_ball_low", "level": "MASTER",
+      "name": "Two-ball low together", "summary": "Together, shin-high.",
+      "pattern": ["TWO_TOGETHER"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.5, "maxHeight": 0.6,
+      "steps": ["Sit low.", "Both balls together, no higher than your shins."],
+      "cues": ["Fingertips, fast."],
+      "source": "Breakthrough Basketball two-ball drills"
+    },
+    {
+      "id": "two_ball_alt_fast", "level": "MASTER",
+      "name": "Two-ball alternate, fast", "summary": "Alternate at three dribbles a second.",
+      "pattern": ["TWO_ALT"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 3.0,
+      "steps": ["Alternate as fast as you can keep it even."],
+      "cues": ["Speed without losing the beat."],
+      "source": "Breakthrough Basketball two-ball drills"
+    },
+    {
+      "id": "full_kyrie", "level": "MASTER",
+      "name": "Full Kyrie: hang–cross–between–behind–spin", "summary": "Five-move chain.",
+      "pattern": ["HANG", "CROSS", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hang.", "Cross.", "Between.", "Behind.", "Spin."],
+      "cues": ["Slow it down until it's clean, then speed it up."],
+      "source": "Combination of the Kyrie moves above"
+    },
+    {
+      "id": "counter_chain", "level": "MASTER",
+      "name": "Counter chain", "summary": "Cross, cross back, between, behind, in-and-out.",
+      "pattern": ["CROSS", "CROSS", "BETWEEN", "BEHIND", "INOUT"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Cross.", "Cross back.", "Between.", "Behind.", "In-and-out."],
+      "cues": ["Every move answers the last one."],
+      "source": "HoopsKing: combo into counter"
+    },
+
+    {
+      "id": "speed_pound_right", "level": "BEGINNER",
+      "name": "Rapid-fire pounds (right)", "summary": "Shin-high pounds as fast as you can keep them.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 3.0, "maxHeight": 0.6,
+      "steps": ["Sit lower than your normal stance.", "Pound with your right hand, ball under your shin.", "Speed up until the bounces almost blur, then hold that speed."],
+      "cues": ["Fingertips, not palm.", "Faster hands, same height."],
+      "source": "Common stationary ball-handling drill (speed pounds)"
+    },
+    {
+      "id": "speed_pound_left", "level": "BEGINNER",
+      "name": "Rapid-fire pounds (left)", "summary": "Same speed pounds with your left hand.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 3.0, "maxHeight": 0.6,
+      "steps": ["Sit low.", "Pound with your left hand, ball under your shin.", "Go as fast as you can while it stays under control."],
+      "cues": ["Match your right hand's speed.", "Eyes on the phone."],
+      "source": "Common stationary ball-handling drill (speed pounds)"
+    },
+    {
+      "id": "fast_v", "level": "BEGINNER",
+      "name": "Fast V-dribble", "summary": "V-dribbles on a clock. Quick push, quick pull.",
+      "pattern": ["V"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.0,
+      "steps": ["Ball in either hand.", "Push it to the middle, pull it back outside your foot.", "Keep the V going for 30 seconds without slowing down."],
+      "cues": ["Hand on the side of the ball.", "Short, sharp pushes."],
+      "source": "HoopsKing pound series (front V dribbles)"
+    },
+    {
+      "id": "v_cross", "level": "BEGINNER",
+      "name": "V into crossover", "summary": "One V-dribble, then cross it to the other hand.",
+      "pattern": ["V", "CROSS"], "target": {"type": "REPS", "value": 12},
+      "steps": ["V-dribble once: push to the middle, pull back out.", "Cross the ball over to your other hand.", "V with that hand, cross back."],
+      "cues": ["The V sets up the defender, the cross beats him.", "Stay low through both."],
+      "source": "Built from the V-dribble and crossover above"
+    },
+    {
+      "id": "pound_cross_both", "level": "BEGINNER",
+      "name": "Pound-cross, both hands", "summary": "Right pound, cross, left pound, cross back.",
+      "pattern": ["POUND_R", "CROSS", "POUND_L", "CROSS"], "target": {"type": "REPS", "value": 10},
+      "steps": ["One hard pound with your right hand.", "Cross it to your left.", "One hard pound with your left hand, then cross back to your right."],
+      "cues": ["Every dribble is a pound, the cross too.", "Same rhythm on both sides."],
+      "source": "Basketball Canada change-of-direction progression"
+    },
+    {
+      "id": "low_cross", "level": "BEGINNER",
+      "name": "Ankle-high crossovers", "summary": "Crossovers that never rise past your shin.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 30}, "maxHeight": 0.6,
+      "steps": ["Sit down low.", "Cross the ball hand to hand, bouncing it in front of your feet.", "Keep every bounce below your shin for the full 30 seconds."],
+      "cues": ["Lower ball, shorter trip, harder to steal.", "Wide and low beats fast and high."],
+      "source": "Andscape on Kyrie's very low dribble"
+    },
+    {
+      "id": "inout_pound", "level": "BEGINNER",
+      "name": "In-and-out, two pounds", "summary": "Sell the fake, then reset with two pounds.",
+      "pattern": ["INOUT", "POUND", "POUND"], "target": {"type": "REPS", "value": 10},
+      "steps": ["In-and-out: push the ball toward the middle and pull it back out with the same hand.", "Dip your shoulder like you're crossing.", "Two hard pounds, then go again."],
+      "cues": ["Shoulder and eyes sell it, not the ball.", "Pounds stay low after the fake."],
+      "source": "Built from the in-and-out above"
+    },
+    {
+      "id": "between_pound", "level": "BEGINNER",
+      "name": "Between, pound", "summary": "Between the legs, one pound to reset, repeat.",
+      "pattern": ["BETWEEN", "POUND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Stagger your feet.", "Go between your legs to the other hand.", "One hard pound with that hand, then go between again."],
+      "cues": ["The pound gets the ball back under control.", "Switch which foot is forward as you go."],
+      "source": "Basketball Canada: 3 ways to change direction"
+    },
+    {
+      "id": "behind_pound", "level": "BEGINNER",
+      "name": "Behind, pound", "summary": "Behind the back, one pound to reset, repeat.",
+      "pattern": ["BEHIND", "POUND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Wrap the ball behind your back to the other hand.", "Pound it once hard.", "Wrap it back behind you."],
+      "cues": ["Wrap around your hip, not up your back.", "Catch it low and pound right away."],
+      "source": "Basketball Canada: 3 ways to change direction"
+    },
+    {
+      "id": "hesi_behind", "level": "PRO",
+      "name": "Hesi into behind", "summary": "Freeze the defender, then wrap it behind your back.",
+      "pattern": ["HESI", "BEHIND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Hesi: rise up a little and slow the dribble like you're about to stop.", "Right out of the hesi, wrap the ball behind your back.", "Go back the other way."],
+      "cues": ["Sell the hesi with your eyes and chest.", "Burst on the behind."],
+      "source": "Built from the hesi and behind-the-back drills"
+    },
+    {
+      "id": "inout_behind", "level": "PRO",
+      "name": "In-and-out into behind", "summary": "Fake one way, wrap it the other.",
+      "pattern": ["INOUT", "BEHIND"], "target": {"type": "REPS", "value": 12},
+      "steps": ["In-and-out with your shoulder dip.", "As the ball comes back out, wrap it behind your back.", "In-and-out with the other hand, behind back."],
+      "cues": ["Shoulder dip on the fake.", "No pound between the two moves."],
+      "source": "Built from the in-and-out and behind-the-back drills"
+    },
+    {
+      "id": "behind_between", "level": "PRO",
+      "name": "Behind into between", "summary": "Wrap behind, then straight between the legs.",
+      "pattern": ["BEHIND", "BETWEEN"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Behind the back to the other hand.", "Straight away, go between your legs back.", "Keep it going without a pound."],
+      "cues": ["Step into the between so the ball has room.", "Low the whole way."],
+      "source": "Built from the between and behind drills"
+    },
+    {
+      "id": "cross_inout", "level": "PRO",
+      "name": "Crossover into in-and-out", "summary": "Cross, then fake the cross back.",
+      "pattern": ["CROSS", "INOUT"], "target": {"type": "REPS", "value": 12},
+      "steps": ["Cross the ball to your other hand.", "Fake crossing it back with an in-and-out.", "Cross for real and do it on the other side."],
+      "cues": ["The defender expects the cross back. Make him bite.", "Sell it with your shoulder."],
+      "source": "Built from the crossover and in-and-out drills"
+    },
+    {
+      "id": "triple_cross", "level": "PRO",
+      "name": "Triple crossover", "summary": "Three crossovers in a row, no pound between.",
+      "pattern": ["CROSS", "CROSS", "CROSS"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Cross, cross, cross, hand to hand.", "No extra dribble between them.", "Stay wide on all three."],
+      "cues": ["Each cross as hard as the first.", "Don't let them shrink in the middle."],
+      "source": "Built from the double crossover"
+    },
+    {
+      "id": "spin_cross", "level": "PRO",
+      "name": "Spin into crossover", "summary": "Spin, come out of it and cross straight away.",
+      "pattern": ["SPIN", "CROSS"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Spin move: plant your foot and turn your back to the phone, pulling the ball with you.", "Come out facing the phone and cross the ball over.", "Spin the other way."],
+      "cues": ["Pull the ball tight to your hip on the spin.", "Find the phone with your eyes fast."],
+      "source": "Built from the spin and crossover drills"
+    },
+    {
+      "id": "hesi_spin", "level": "PRO",
+      "name": "Hesi into spin", "summary": "Slow it down, then spin away.",
+      "pattern": ["HESI", "SPIN"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Hesi: rise up, slow the dribble.", "Right out of it, spin.", "Reset and do it with the other hand."],
+      "cues": ["Hesi slow, spin fast.", "Ball tight on the spin."],
+      "source": "Built from the hesi and spin drills"
+    },
+    {
+      "id": "snatch_between", "level": "PRO",
+      "name": "Snatch-back into between", "summary": "Retreat dribble, then between the legs.",
+      "pattern": ["RETREAT", "BETWEEN"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Snatch-back: pull the ball back as you hop back a step.", "Go between your legs as you land.", "Step forward and do it again."],
+      "cues": ["Hop back, don't drift back.", "Ball stays low as you retreat."],
+      "source": "Built from the snatch-back crossover"
+    },
+    {
+      "id": "snatch_behind", "level": "PRO",
+      "name": "Snatch-back into behind", "summary": "Retreat dribble, then wrap it behind.",
+      "pattern": ["RETREAT", "BEHIND"], "target": {"type": "REPS", "value": 10},
+      "steps": ["Snatch-back: hop back a step with the ball.", "Wrap it behind your back as you land.", "Step forward and go again."],
+      "cues": ["Create space first, then change hands.", "Low on the wrap."],
+      "source": "Built from the snatch-back crossover"
+    },
+    {
+      "id": "speed_behind", "level": "PRO",
+      "name": "Speed behind the back", "summary": "Behind-the-backs on a clock.",
+      "pattern": ["BEHIND"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 1.4,
+      "steps": ["Wrap the ball behind your back hand to hand.", "Keep it going for 30 seconds.", "Speed up only while it stays clean."],
+      "cues": ["Push it around your hip.", "Stay low."],
+      "source": "Built from the behind-the-back drill"
+    },
+    {
+      "id": "hesi_cross_spin", "level": "MASTER",
+      "name": "Hesi, cross, spin", "summary": "Freeze, cross, spin away.",
+      "pattern": ["HESI", "CROSS", "SPIN"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hesi to freeze the defender.", "Cross it over.", "Spin away from the cross."],
+      "cues": ["Three speeds: slow, fast, faster.", "Ball tight on the spin."],
+      "source": "Built from the Pro hesi, crossover and spin drills"
+    },
+    {
+      "id": "double_between_behind", "level": "MASTER",
+      "name": "Between, between, behind", "summary": "Two betweens and a wrap.",
+      "pattern": ["BETWEEN", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Between the legs, then straight back between.", "Wrap it behind your back.", "Start again on the other side."],
+      "cues": ["Feet keep moving between the moves.", "No extra pounds."],
+      "source": "Built from the double between and behind drills"
+    },
+    {
+      "id": "inout_between_behind", "level": "MASTER",
+      "name": "In-and-out, between, behind", "summary": "Fake, switch under, wrap back.",
+      "pattern": ["INOUT", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["In-and-out with a shoulder dip.", "Between your legs.", "Behind your back."],
+      "cues": ["Sell the first move or the rest don't matter.", "Low and quick."],
+      "source": "Built from the Pro in-and-out, between and behind drills"
+    },
+    {
+      "id": "snatch_cross_behind", "level": "MASTER",
+      "name": "Snatch-back, cross, behind", "summary": "Make space, cross, wrap.",
+      "pattern": ["RETREAT", "CROSS", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hop back with a snatch-back.", "Cross the ball over.", "Wrap it behind your back."],
+      "cues": ["Space first, then go.", "Each move flows straight into the next."],
+      "source": "Built from the snatch-back crossover"
+    },
+    {
+      "id": "hang_between_cross_behind", "level": "MASTER",
+      "name": "Hang, between, cross, behind", "summary": "Four moves off a hang dribble.",
+      "pattern": ["HANG", "BETWEEN", "CROSS", "BEHIND"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hang: hold the ball up at your hip for a beat.", "Between the legs.", "Cross it over, then wrap it behind your back."],
+      "cues": ["The hang is slow, everything after is fast.", "No pounds in the chain."],
+      "source": "Built from the Pro hang and combo drills"
+    },
+    {
+      "id": "speed_cross_between", "level": "MASTER",
+      "name": "Speed cross-between", "summary": "Cross and between, under a second each rep.",
+      "pattern": ["CROSS", "BETWEEN"], "target": {"type": "REPS", "value": 12}, "maxRepMs": 900,
+      "steps": ["Cross it over.", "Straight into between the legs.", "Do the pair in under a second."],
+      "cues": ["Speed only counts if it's clean.", "Low stance keeps it quick."],
+      "source": "Built from the Pro cross-between drill"
+    },
+    {
+      "id": "two_ball_alt_low", "level": "MASTER",
+      "name": "Two-ball low alternate", "summary": "Alternating two-ball dribbles under your shin.",
+      "pattern": ["TWO_ALT"], "target": {"type": "SECONDS", "value": 30}, "minTempo": 2.5, "maxHeight": 0.6,
+      "steps": ["A ball in each hand, sit low.", "Alternate: one ball goes down as the other comes up.", "Keep both below your shin."],
+      "cues": ["Even beat: left, right, left, right.", "Weak hand as low as strong hand."],
+      "source": "Common two-ball handling drill"
+    },
+    {
+      "id": "six_move_chain", "level": "MASTER",
+      "name": "Six-move chain", "summary": "Hesi, in-and-out, cross, between, behind, spin.",
+      "pattern": ["HESI", "INOUT", "CROSS", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 5},
+      "steps": ["Hesi, then in-and-out.", "Cross, between, behind.", "Finish with a spin. Reset and go again."],
+      "cues": ["Every move clean, no extra pounds.", "Eyes up through all six."],
+      "source": "Built from every move in the app"
+    },
+    {
+      "id": "gm_speed_kyrie_chain", "level": "GRANDMASTER", "gate": true,
+      "name": "Speed Kyrie chain", "summary": "Hesi, cross, between, behind in under 2.4 seconds.",
+      "pattern": ["HESI", "CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8}, "maxRepMs": 2400,
+      "steps": ["Hesi, cross, between, behind: the Master chain.", "Now the whole rep has to land in under 2.4 seconds.", "Reset and go again."],
+      "cues": ["Fast only counts if it's clean.", "No extra pounds anywhere."],
+      "source": "Built from the Master Kyrie chain"
+    },
+    {
+      "id": "gm_low_speed_cross", "level": "GRANDMASTER", "gate": true,
+      "name": "Low speed crossovers, 45 s", "summary": "Shin-high crosses, fast, for 45 seconds.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 45}, "minTempo": 2.2, "maxHeight": 0.6,
+      "steps": ["Sit low in your stance.", "Cross it over, wide and no higher than your shin.", "Keep going for 45 seconds."],
+      "cues": ["Lower makes it faster, not slower.", "Eyes up the whole time."],
+      "source": "Built from the Master speed crossovers"
+    },
+    {
+      "id": "gm_two_ball_together_fast", "level": "GRANDMASTER", "gate": true,
+      "name": "Two-ball together, fast", "summary": "Both balls on one beat, 45 seconds.",
+      "pattern": ["TWO_TOGETHER"], "target": {"type": "SECONDS", "value": 45}, "minTempo": 2.5, "maxHeight": 0.7,
+      "steps": ["A ball in each hand.", "Pound both at the same time, below the knee.", "Hold the beat for 45 seconds."],
+      "cues": ["One sound, not two.", "Weak hand as hard as strong hand."],
+      "source": "Built from the Master two-ball drills"
+    },
+    {
+      "id": "gm_seven_move_chain", "level": "GRANDMASTER", "gate": true,
+      "name": "Seven-move chain", "summary": "In-and-out, cross, between, behind, hesi, cross, spin.",
+      "pattern": ["INOUT", "CROSS", "BETWEEN", "BEHIND", "HESI", "CROSS", "SPIN"], "target": {"type": "REPS", "value": 5},
+      "steps": ["In-and-out, cross, between, behind.", "Hesi, cross again.", "Finish with a spin. That's one rep."],
+      "cues": ["Learn it slow, then speed it up.", "Eyes up through all seven."],
+      "source": "Built from the Master six-move chain"
+    },
+    {
+      "id": "gm_double_hesi_cross_behind", "level": "GRANDMASTER",
+      "name": "Double hesi, cross, behind", "summary": "Two freezes, then go.",
+      "pattern": ["HESI", "HESI", "CROSS", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Hesi, then hesi again.", "Cross it over hard.", "Wrap it behind your back."],
+      "cues": ["Sell both hesis: rise up each time.", "Explode out of the second one."],
+      "source": "Built from the Pro hesi and Master chain drills"
+    },
+    {
+      "id": "gm_snatch_between_behind_cross", "level": "GRANDMASTER",
+      "name": "Snatch-back, between, behind, cross", "summary": "Make space, two hidden switches, attack.",
+      "pattern": ["RETREAT", "BETWEEN", "BEHIND", "CROSS"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hop back with a snatch-back.", "Between the legs, then behind the back.", "Attack with a wide cross."],
+      "cues": ["Big hop, then low and quick.", "The last cross is the widest."],
+      "source": "Built from the Master snatch-back drills"
+    },
+    {
+      "id": "gm_spin_cross_spin", "level": "GRANDMASTER",
+      "name": "Spin, cross, spin", "summary": "Spin one way, cross, spin back.",
+      "pattern": ["SPIN", "CROSS", "SPIN"], "target": {"type": "REPS", "value": 8},
+      "steps": ["Spin.", "Cross it over as you come out.", "Spin back the other way."],
+      "cues": ["Ball tight to your hip on both spins.", "Stay low coming out."],
+      "source": "Built from the Pro spin and crossover drills"
+    },
+    {
+      "id": "gm_speed_behind_low", "level": "GRANDMASTER",
+      "name": "Low speed behind the back, 45 s", "summary": "Fast wraps, under the knee.",
+      "pattern": ["BEHIND"], "target": {"type": "SECONDS", "value": 45}, "minTempo": 1.6, "maxHeight": 0.7,
+      "steps": ["Behind the back, hand to hand.", "Keep every bounce under the knee.", "Go for 45 seconds."],
+      "cues": ["Push it around your hip.", "Sit lower when you speed up."],
+      "source": "Built from the Pro speed behind-the-back drill"
+    },
+    {
+      "id": "gm_speed_inout_cross", "level": "GRANDMASTER",
+      "name": "Speed in-and-out cross", "summary": "Fake and cross in under a second.",
+      "pattern": ["INOUT", "CROSS"], "target": {"type": "REPS", "value": 12}, "maxRepMs": 900,
+      "steps": ["In-and-out with a shoulder dip.", "Straight into a crossover.", "The pair has to land in under a second."],
+      "cues": ["Fast hands, big sell.", "Low the whole way."],
+      "source": "Built from the Pro in-and-out crossover"
+    },
+    {
+      "id": "gm_hang_hesi_cross_between", "level": "GRANDMASTER",
+      "name": "Hang, hesi, cross, between", "summary": "Slow, slower, fast, faster.",
+      "pattern": ["HANG", "HESI", "CROSS", "BETWEEN"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hang the ball at your hip.", "Hesi.", "Cross, then between the legs."],
+      "cues": ["Two slow moves set up two fast ones.", "No pounds in the chain."],
+      "source": "Built from the Pro hang and hesi drills"
+    },
+    {
+      "id": "gm_two_ball_alt_low_fast", "level": "GRANDMASTER",
+      "name": "Two-ball alternate, low and fast", "summary": "Alternate at three a second, shin-high.",
+      "pattern": ["TWO_ALT"], "target": {"type": "SECONDS", "value": 45}, "minTempo": 3.0, "maxHeight": 0.6,
+      "steps": ["A ball in each hand, sit low.", "Alternate left, right, under your shins.", "Three dribbles a second for 45 seconds."],
+      "cues": ["Even beat.", "Fingertips, not palms."],
+      "source": "Built from the Master two-ball drills"
+    },
+    {
+      "id": "gm_between_behind_twice", "level": "GRANDMASTER",
+      "name": "Between, behind, between, behind", "summary": "Four hidden switches in a row.",
+      "pattern": ["BETWEEN", "BEHIND", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Between the legs, then behind the back.", "Do it again without stopping."],
+      "cues": ["Feet keep moving.", "Low on every switch."],
+      "source": "Built from the Master between and behind drills"
+    },
+    {
+      "id": "gm_v_chain", "level": "GRANDMASTER",
+      "name": "V-dribble into the chain", "summary": "V, cross, between, behind.",
+      "pattern": ["V", "CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 6},
+      "steps": ["One V-dribble out front.", "Cross, between, behind."],
+      "cues": ["The V sets the rhythm.", "No extra pounds."],
+      "source": "Built from the Beginner V-dribble and Master chains"
+    },
+    {
+      "id": "gm_left_pound_chain", "level": "GRANDMASTER",
+      "name": "Left pound into the chain", "summary": "Weak hand starts it: pound, cross, between, behind.",
+      "pattern": ["POUND_L", "CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8},
+      "steps": ["One hard pound with your left hand.", "Cross, between, behind."],
+      "cues": ["The weak hand leads.", "Pound hard so the ball comes back fast."],
+      "source": "Built from the Beginner pounds and Master chains"
+    },
+    {
+      "id": "gm_speed_between_low", "level": "GRANDMASTER",
+      "name": "Low speed between the legs, 45 s", "summary": "Fast betweens under the knee.",
+      "pattern": ["BETWEEN"], "target": {"type": "SECONDS", "value": 45}, "minTempo": 1.8, "maxHeight": 0.7,
+      "steps": ["Between the legs, switching feet each time.", "Keep it under the knee for 45 seconds."],
+      "cues": ["Feet and ball on the same beat."],
+      "source": "Built from the Master speed between drill"
+    },
+    {
+      "id": "ky_full_kyrie_fast", "level": "KYRIE", "gate": true,
+      "name": "Full Kyrie, fast", "summary": "Hang, cross, between, behind, spin in under 3.5 seconds.",
+      "pattern": ["HANG", "CROSS", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 8}, "maxRepMs": 3500,
+      "steps": ["The five-move Full Kyrie from Master.", "Now every rep lands in under 3.5 seconds.", "Eight of them."],
+      "cues": ["Hang slow, everything after is fast.", "Tight spin to finish."],
+      "source": "Built from the Master Full Kyrie"
+    },
+    {
+      "id": "ky_speed_cross_60", "level": "KYRIE", "gate": true,
+      "name": "Speed crossovers, 60 s", "summary": "Shin-high crosses at 2.5 a second for a full minute.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60}, "minTempo": 2.5, "maxHeight": 0.6,
+      "steps": ["Sit low.", "Cross it over, wide, under your shin.", "Don't stop for 60 seconds."],
+      "cues": ["Legs burn, ball stays low.", "Eyes up."],
+      "source": "Built from the Grandmaster low speed crossovers"
+    },
+    {
+      "id": "ky_two_ball_alt_60", "level": "KYRIE", "gate": true,
+      "name": "Two-ball alternate, 60 s", "summary": "Three a second, shin-high, a full minute.",
+      "pattern": ["TWO_ALT"], "target": {"type": "SECONDS", "value": 60}, "minTempo": 3.0, "maxHeight": 0.6,
+      "steps": ["A ball in each hand, sit low.", "Alternate under your shins.", "Hold it for 60 seconds."],
+      "cues": ["Even beat when you're tired.", "Weak hand stays as low."],
+      "source": "Built from the Grandmaster two-ball drills"
+    },
+    {
+      "id": "ky_last_chain", "level": "KYRIE", "gate": true,
+      "name": "The last chain", "summary": "Eight moves: hesi, in-and-out, cross, between, behind, spin, cross, behind.",
+      "pattern": ["HESI", "INOUT", "CROSS", "BETWEEN", "BEHIND", "SPIN", "CROSS", "BEHIND"], "target": {"type": "REPS", "value": 5},
+      "steps": ["Hesi, in-and-out.", "Cross, between, behind, spin.", "Cross again and finish behind your back. That's one rep."],
+      "cues": ["Every move in the app, in one rep.", "Slow it down until it's clean."],
+      "source": "Built from every move in the app"
+    },
+    {
+      "id": "ky_counter_counter", "level": "KYRIE",
+      "name": "Counter the counter", "summary": "Cross, cross, between, behind, in-and-out, cross.",
+      "pattern": ["CROSS", "CROSS", "BETWEEN", "BEHIND", "INOUT", "CROSS"], "target": {"type": "REPS", "value": 6},
+      "steps": ["The Master counter chain.", "Then one more cross to attack."],
+      "cues": ["Every move answers the last one."],
+      "source": "Built from the Master counter chain"
+    },
+    {
+      "id": "ky_hesi_inout_between_behind_spin", "level": "KYRIE",
+      "name": "Hesi, in-and-out, between, behind, spin", "summary": "Two fakes, two switches, spin away.",
+      "pattern": ["HESI", "INOUT", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 6}, "maxRepMs": 3200,
+      "steps": ["Hesi, in-and-out.", "Between, behind.", "Spin away. Under 3.2 seconds a rep."],
+      "cues": ["Sell the fakes even at speed."],
+      "source": "Built from the Master hesi and spin chains"
+    },
+    {
+      "id": "ky_spin_between_behind", "level": "KYRIE",
+      "name": "Spin, between, behind", "summary": "Spin out straight into two switches.",
+      "pattern": ["SPIN", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 8}, "maxRepMs": 1800,
+      "steps": ["Spin.", "Between the legs as you come out.", "Behind the back."],
+      "cues": ["Balance out of the spin decides the rest."],
+      "source": "Built from the Pro spin and Master between-behind drills"
+    },
+    {
+      "id": "ky_snatch_full_chain", "level": "KYRIE",
+      "name": "Snatch-back, cross, between, behind, spin", "summary": "Make space, then four moves.",
+      "pattern": ["RETREAT", "CROSS", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hop back with a snatch-back.", "Cross, between, behind.", "Spin away."],
+      "cues": ["Space first, then go.", "No pounds in the chain."],
+      "source": "Built from the Master snatch-back drills"
+    },
+    {
+      "id": "ky_speed_cross_between_behind", "level": "KYRIE",
+      "name": "Speed cross, between, behind", "summary": "Three switches in under 1.3 seconds.",
+      "pattern": ["CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 12}, "maxRepMs": 1300,
+      "steps": ["Cross, between, behind.", "The whole rep in under 1.3 seconds.", "Twelve of them."],
+      "cues": ["Speed only counts if it's clean.", "Low stance keeps it quick."],
+      "source": "Built from the Master cross-between-behind"
+    },
+    {
+      "id": "ky_two_ball_together_60", "level": "KYRIE",
+      "name": "Two-ball together, 60 s", "summary": "Shin-high, three a second, a full minute.",
+      "pattern": ["TWO_TOGETHER"], "target": {"type": "SECONDS", "value": 60}, "minTempo": 3.0, "maxHeight": 0.6,
+      "steps": ["Both balls together, under your shins.", "Three a second for 60 seconds."],
+      "cues": ["One sound, not two.", "Eyes up."],
+      "source": "Built from the Grandmaster two-ball drills"
+    },
+    {
+      "id": "ky_speed_behind_60", "level": "KYRIE",
+      "name": "Speed behind the back, 60 s", "summary": "Fast, low wraps for a full minute.",
+      "pattern": ["BEHIND"], "target": {"type": "SECONDS", "value": 60}, "minTempo": 1.8, "maxHeight": 0.7,
+      "steps": ["Behind the back, hand to hand, under the knee.", "Keep it going for 60 seconds."],
+      "cues": ["Push it around your hip.", "Stay low when you get tired."],
+      "source": "Built from the Grandmaster speed behind-the-back"
+    },
+    {
+      "id": "ky_triple_cross", "level": "KYRIE",
+      "name": "Triple cross", "summary": "Cross, cross, cross in under 1.2 seconds.",
+      "pattern": ["CROSS", "CROSS", "CROSS"], "target": {"type": "REPS", "value": 10}, "maxRepMs": 1200,
+      "steps": ["Three crossovers in a row.", "All three land in under 1.2 seconds."],
+      "cues": ["Wide every time, not just the first one."],
+      "source": "Built from the Pro double crossover"
+    },
+    {
+      "id": "ky_hang_hesi_between_behind_spin", "level": "KYRIE",
+      "name": "Hang, hesi, between, behind, spin", "summary": "Two slow moves, three fast ones.",
+      "pattern": ["HANG", "HESI", "BETWEEN", "BEHIND", "SPIN"], "target": {"type": "REPS", "value": 6},
+      "steps": ["Hang, then hesi.", "Between, behind.", "Spin away."],
+      "cues": ["Change speeds: that's the whole trick."],
+      "source": "Built from the Grandmaster hang drills"
+    },
+    {
+      "id": "ky_speed_inout_between_behind", "level": "KYRIE",
+      "name": "Speed in-and-out, between, behind", "summary": "Fake, switch, wrap in under 1.5 seconds.",
+      "pattern": ["INOUT", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 10}, "maxRepMs": 1500,
+      "steps": ["In-and-out.", "Between, behind.", "Under 1.5 seconds a rep."],
+      "cues": ["Shoulder dip even at full speed."],
+      "source": "Built from the Master in-and-out chain"
+    },
+    {
+      "id": "ky_ten_move_chain", "level": "KYRIE",
+      "name": "Ten-move chain", "summary": "Every move, then the Kyrie chain again.",
+      "pattern": ["HANG", "HESI", "INOUT", "CROSS", "BETWEEN", "BEHIND", "SPIN", "CROSS", "BETWEEN", "BEHIND"], "target": {"type": "REPS", "value": 4},
+      "steps": ["Hang, hesi, in-and-out.", "Cross, between, behind, spin.", "Cross, between, behind. That's one rep."],
+      "cues": ["Learn it in halves, then join it.", "Eyes up the whole way."],
+      "source": "Built from every move in the app"
+    },
+    {
+      "id": "game_pop_right", "level": "BEGINNER",
+      "name": "Target pop: dribble right", "summary": "HomeCourt-style: keep pounding right, tap the squares with your left.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HAND", "dribbleHand": "RIGHT", "lifetimeMs": 3000},
+      "steps": ["Pound the ball with your right hand the whole minute.", "Squares pop up around you. Tap each one with your left hand.", "The faster you tap, the more points. Wait too long and it's a miss."],
+      "cues": ["Eyes on the screen for the targets means eyes up, not on the ball.", "Two quick dribbles bring the next target sooner."],
+      "source": "HomeCourt Dribble Workout (hit virtual targets with your off hand)"
+    },
+    {
+      "id": "game_pop_left", "level": "BEGINNER",
+      "name": "Target pop: dribble left", "summary": "Pound left, tap the squares with your right.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HAND", "dribbleHand": "LEFT", "lifetimeMs": 3000},
+      "steps": ["Pound with your left hand the whole minute.", "Tap each square with your right hand."],
+      "cues": ["Weak hand dribbling while your strong hand reaches. That's the point."],
+      "source": "HomeCourt Dribble Workout"
+    },
+    {
+      "id": "game_pop_switch", "level": "BEGINNER",
+      "name": "Target pop: switch sides", "summary": "Targets swap sides. Cross over to free the hand on that side.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "SWITCH", "lifetimeMs": 3000},
+      "steps": ["Squares alternate left and right.", "Cross the ball to the other hand, then tap the square with the free hand on its side."],
+      "cues": ["Cross low and fast, tap, cross back."],
+      "source": "HomeCourt Dribble Workout"
+    },
+    {
+      "id": "game_hesi", "level": "BEGINNER",
+      "name": "Hesi targets", "summary": "Squares start grey. Wait for green, then tap.",
+      "pattern": ["HESI"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HESI", "dribbleHand": "RIGHT", "lifetimeMs": 2500},
+      "steps": ["Pound right-handed.", "A grey square appears: keep dribbling, don't touch it.", "After two dribbles it turns green: tap it with your left hand. Tap early and it's a miss."],
+      "cues": ["Patience, then explode. Same as a real hesi."],
+      "source": "HomeCourt hesitation target variant"
+    },
+    {
+      "id": "game_speed_pop", "level": "BEGINNER",
+      "name": "Speed pop", "summary": "Target pop with less time per square.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HAND", "dribbleHand": "RIGHT", "lifetimeMs": 1800},
+      "steps": ["Pound right, tap squares with your left, fast.", "Each square only lasts under 2 seconds."],
+      "cues": ["Quick dribble, quick hands."],
+      "source": "HomeCourt Dribble Workout"
+    },
+    {
+      "id": "game_zones_cross", "level": "BEGINNER",
+      "name": "Crossover zones", "summary": "Dribble the ball into the lit box: left, right, left, right.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "ZONES", "layout": "CROSS", "lifetimeMs": 2500},
+      "steps": ["Two boxes on the floor, one each side of your feet. One lights up.", "Cross the ball over so it bounces into the lit box.", "It switches sides every hit."],
+      "cues": ["The box is low, so the dribble has to be low.", "Wide and hard."],
+      "source": "HomeCourt targets where the ball has to go"
+    },
+    {
+      "id": "game_zones_wide", "level": "BEGINNER",
+      "name": "Wide crossover zones", "summary": "Same, with the boxes further out.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "ZONES", "layout": "CROSS", "lifetimeMs": 2500, "wide": true},
+      "steps": ["Boxes sit well outside your feet.", "Push every cross wide enough to land in the lit box."],
+      "cues": ["A wide cross moves the defender. A narrow one doesn't."],
+      "source": "HomeCourt targets where the ball has to go"
+    },
+    {
+      "id": "game_zones_random", "level": "BEGINNER",
+      "name": "Random zones", "summary": "Left, middle or right: get the ball there.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "ZONES", "layout": "RANDOM", "lifetimeMs": 2500},
+      "steps": ["Three boxes: left, middle, right. One lights at random.", "Get the ball into it with whatever move works: cross, in-and-out, V."],
+      "cues": ["React, don't guess."],
+      "source": "HomeCourt targets where the ball has to go"
+    },
+    {
+      "id": "game_hesi_left", "level": "BEGINNER",
+      "name": "Hesi targets (left)", "summary": "Dribble left, wait for green, tap with your right.",
+      "pattern": ["HESI"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HESI", "dribbleHand": "LEFT", "lifetimeMs": 2500},
+      "steps": ["Pound with your left hand.", "A grey square appears. Keep dribbling until it turns green.", "Tap it with your right hand. Too early is a miss."],
+      "cues": ["Patience, then burst.", "Keep the left hand pounding."],
+      "source": "HomeCourt-style dribble targets"
+    },
+    {
+      "id": "game_speed_pop_left", "level": "BEGINNER",
+      "name": "Speed pop (left)", "summary": "Left-hand dribble, squares vanish fast.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "HAND", "dribbleHand": "LEFT", "lifetimeMs": 1800},
+      "steps": ["Pound with your left hand.", "Tap each square with your right hand before it disappears.", "Each one lasts under 2 seconds."],
+      "cues": ["Eyes up, find the square.", "Don't stop the dribble to reach."],
+      "source": "HomeCourt-style dribble targets"
+    },
+    {
+      "id": "game_switch_fast", "level": "BEGINNER",
+      "name": "Fast switch", "summary": "Squares swap sides and go fast.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "SWITCH", "lifetimeMs": 2000},
+      "steps": ["Squares appear on alternating sides.", "Cross the ball over to free the hand that has to tap.", "Each square lasts 2 seconds."],
+      "cues": ["Cross early so your hand is ready.", "Keep the ball low."],
+      "source": "HomeCourt-style dribble targets"
+    },
+    {
+      "id": "game_zones_fast", "level": "BEGINNER",
+      "name": "Fast random zones", "summary": "Random floor zones that don't wait.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "ZONES", "layout": "RANDOM", "lifetimeMs": 1800},
+      "steps": ["Left, middle or right lights up.", "Get the ball into it in under 2 seconds."],
+      "cues": ["React, don't guess.", "Low dribbles get there faster."],
+      "source": "HomeCourt targets where the ball has to go"
+    },
+    {
+      "id": "game_zones_wide_random", "level": "BEGINNER",
+      "name": "Wide random zones", "summary": "Random zones pushed out wide.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 60},
+      "game": {"type": "ZONES", "layout": "RANDOM", "lifetimeMs": 2500, "wide": true},
+      "steps": ["Zones light up wide, outside your feet.", "Get the ball there with wide crosses and V-dribbles."],
+      "cues": ["Wide moves make defenders move.", "Stay in your stance."],
+      "source": "HomeCourt targets where the ball has to go"
+    },
+    {
+      "id": "bench_behind", "level": "BEGINNER", "benchmark": true,
+      "name": "Benchmark: 30 s behind the back", "summary": "Clean behind-the-backs in 30 seconds.",
+      "pattern": ["BEHIND"], "target": {"type": "SECONDS", "value": 30},
+      "steps": ["Behind the back, hand to hand, as fast as you can keep it clean."],
+      "cues": ["Only clean ones count."],
+      "source": "App benchmark"
+    },
+    {
+      "id": "bench_cross", "level": "BEGINNER", "benchmark": true,
+      "name": "Benchmark: 30 s crossovers", "summary": "Clean crossovers in 30 seconds. Retest every 2 weeks.",
+      "pattern": ["CROSS"], "target": {"type": "SECONDS", "value": 30},
+      "steps": ["Low, wide crossovers as fast as you can keep them clean."],
+      "cues": ["Only clean ones count."],
+      "source": "App benchmark"
+    },
+    {
+      "id": "bench_pound_right", "level": "BEGINNER", "benchmark": true,
+      "name": "Benchmark: 30 s right pounds", "summary": "Clean right-hand pounds in 30 seconds.",
+      "pattern": ["POUND_R"], "target": {"type": "SECONDS", "value": 30},
+      "steps": ["Right-hand pounds, as fast as you can keep them low."],
+      "cues": ["Only clean ones count."],
+      "source": "App benchmark"
+    },
+    {
+      "id": "bench_pound_left", "level": "BEGINNER", "benchmark": true,
+      "name": "Benchmark: 30 s left pounds", "summary": "Clean left-hand pounds in 30 seconds.",
+      "pattern": ["POUND_L"], "target": {"type": "SECONDS", "value": 30},
+      "steps": ["Left-hand pounds, as fast as you can keep them low."],
+      "cues": ["Only clean ones count."],
+      "source": "App benchmark"
+    },
+    {
+      "id": "bench_between", "level": "BEGINNER", "benchmark": true,
+      "name": "Benchmark: 30 s between the legs", "summary": "Clean betweens in 30 seconds.",
+      "pattern": ["BETWEEN"], "target": {"type": "SECONDS", "value": 30},
+      "steps": ["Between the legs, switching feet, as fast as you can keep it clean."],
+      "cues": ["Only clean ones count."],
+      "source": "App benchmark"
+    }
+  ]
+}

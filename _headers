@@ -1,0 +1,8 @@
+/*.mjs
+  Content-Type: text/javascript; charset=utf-8
+/vendor/mediapipe/wasm/*.wasm
+  Content-Type: application/wasm
+/models/*
+  Cache-Control: public, max-age=604800
+/vendor/*
+  Cache-Control: public, max-age=604800
